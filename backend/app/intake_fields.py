@@ -383,6 +383,10 @@ class QualityFlagInput(Intake):
         alias='标记人',
         default=None,
     )
+    field_9: str | None = Field(
+        alias='检定编号',
+        default=None,
+    )
     field_5: str | None = Field(
         alias='登记编号',
         default=None,
